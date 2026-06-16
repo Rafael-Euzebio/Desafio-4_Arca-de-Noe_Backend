@@ -1,4 +1,4 @@
-# Desafio 4 — API com PostgreSQL e Docker
+# Desafio 4 — Arca de Nóe
 
 ## Visão geral
 
@@ -23,6 +23,8 @@ Neste desafio, tanto a **API** quanto o **PostgreSQL** devem rodar em containers
 A API deve ter um **Dockerfile**.
 
 A API e o banco devem ser orquestrados com **Docker Compose**.
+
+O nome **Arca de Noé** faz referência à embarcação da narrativa bíblica construída para preservar vida em um ambiente isolado e protegido. Neste desafio, a ideia é parecida: empacotar a API e o banco de dados em containers, criando um ambiente reproduzível, isolado e fácil de executar com Docker Compose.
 
 ## Contexto: por que Docker?
 
